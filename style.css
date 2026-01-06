@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+
+.sayfa-kapsayici {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 10px;
+}
+
+
+.cerceve {
+    border: 2px solid #333;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+
+.gri-baslik {
+    background-color: #e0e0e0;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+}
+
+
+.icerik {
+    padding: 20px;
+}
+
+.merkez {
+    text-align: center;
+}
+
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #555;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+
+.kart-izgara {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+
+.kart {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+.kart img {
+    width: 80px;
+    height: 80px;
+    background-color: #ddd;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.detay-buton {
+    background-color: #444;
+    color: white;
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.gizli {
+    display: none; 
+}
+
+.detay-flex {
+    display: flex;
+    gap: 20px;
+}
+
+.detay-resim {
+    width: 120px;
+    height: 120px;
+    background-color: #ccc;
+}
+
+.geri-buton {
+    background-color: #333;
+    margin-top: 20px;
+}
+
+
+.durum-kutusu {
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    color: red;
+}

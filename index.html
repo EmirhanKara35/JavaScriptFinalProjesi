@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Programlamas Final Projesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sayfa-kapsayici">
+        
+        <div class="cerceve">
+            <div class="gri-baslik">KÖPEK REHBERİ</div>
+<div class="icerik merkez">
+    <p>Dog CEO API kullanılarak hazırladığım JavaScript final projesi.</p>
+</div>
+        </div>
+
+        <div class="cerceve">
+            <div class="gri-baslik">ARAMA / FİLTRE</div>
+            <div class="icerik merkez">
+                <input type="text" id="aramaInput" placeholder="Köpek Cinsi Ara...">
+                <select id="siralaSelect">
+                    <option value="yok">Sıralama Seç</option>
+                    <option value="az">A'dan Z'ye</option>
+                    <option value="za">Z'den A'ya</option>
+                </select>
+                <button id="araButon">Ara / Listele</button>
+            </div>
+        </div>
+
+        <div id="durumMesaji" class="durum-kutusu"></div>
+
+        <div class="cerceve">
+            <div class="gri-baslik">KART LİSTESİ</div>
+            <div class="icerik">
+                <div id="kartAlani" class="kart-izgara">
+                    </div>
+            </div>
+        </div>
+
+        <div id="detayKutusu" class="cerceve gizli">
+            <div class="gri-baslik">KART DETAY BAŞLIĞI</div>
+            <div class="icerik">
+                <div class="detay-flex">
+                    <img src="https://via.placeholder.com/150" class="detay-resim" alt="Profil">
+                    <div id="detayYazilari">
+                        </div>
+                </div>
+                <button onclick="kapatDetay()" class="geri-buton">Geri / Kapat</button>
+            </div>
+        </div>
+
+       <div class="cerceve">
+    <div class="gri-baslik">HAKKIMIZDA & İLETİŞİM</div>
+    <div class="icerik">
+        <h3>Proje Hakkında</h3>
+        <p>Bu çalışma, JavaScript Programlama dersi final ödevi olarak hazırlanmıştır. Uygulama, <b>Dog CEO API</b> servisine bağlanarak rastgele köpek görsellerini listelemektedir.</p>
+        
+        
+        <hr>
+        
+        <h3>İletişim Bilgileri</h3>
+        
+        <p><b>Öğrenci:</b> Emirhan Kara</p>
+        <p><b>Bölüm:</b> Ön Yüz Yazılım</p>
+        <p><b>E-Posta:</b> 2505903034@ogrenci.karabuk.edu.tr</p>
+    </div>
+</div>
+
+        <footer>
+            © 2026 - Tüm hakları saklıdır
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
